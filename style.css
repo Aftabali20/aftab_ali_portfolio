@@ -708,6 +708,10 @@ body {
     object-fit: cover;
 }
 
+.project-image-portrait img {
+    object-fit: contain;
+}
+
 .project-image-placeholder {
     display: grid;
     place-items: center;
