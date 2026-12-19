@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -33,39 +33,52 @@
     </div>
 </nav>
 
-<!-- ANIMATED BACKGROUND -->
-<div class="animated-bg">
-    <div class="gradient-orb orb-1"></div>
-    <div class="gradient-orb orb-2"></div>
-    <div class="gradient-orb orb-3"></div>
-</div>
-
 <!-- HERO -->
 <header class="hero" id="home">
-    <div class="hero-content reveal">
-        <div class="hero-badge">
-            <span class="badge-dot"></span>
-            Available for freelance
-        </div>
-        <h1 class="glitch" data-text="AFTAB ALI">AFTAB ALI</h1>
-        <p class="hero-subtitle">Senior Unity Developer</p>
-        <p class="hero-description">Building mobile games in Unity since 2018.</p>
-
-        <div class="hero-buttons">
-            <a href="#featured" class="btn btn-primary">
-                <span>View Featured Games</span>
-                <i class="fas fa-arrow-right"></i>
+    <div class="hero-inner">
+        <address class="hero-contact" id="contact" aria-label="Contact details">
+            <div class="hero-email">
+                <a href="mailto:aftab1631@gmail.com" id="hero-email">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                    <span>aftab1631@gmail.com</span>
+                </a>
+                <button type="button" class="copy-email" id="copy-email" hidden>
+                    <i class="far fa-copy" aria-hidden="true"></i>
+                    <span>Copy email</span>
+                </button>
+            </div>
+            <a href="tel:+923126004249">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <span>+92 312 6004249</span>
             </a>
-            <a href="#contact" class="btn btn-outline">
-                <span>Let's Talk</span>
-                <i class="fas fa-message"></i>
+            <a href="https://linkedin.com/in/aftabali07" target="_blank" rel="noopener">
+                <i class="fab fa-linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+                <i class="fas fa-arrow-up-right-from-square contact-external" aria-hidden="true"></i>
+            </a>
+            <span class="visually-hidden" id="copy-status" role="status"></span>
+        </address>
+
+        <div class="hero-layout">
+            <div class="hero-content">
+                <p class="hero-badge"><span class="badge-dot" aria-hidden="true"></span> Available for freelance</p>
+                <h1>Aftab Ali</h1>
+                <p class="hero-subtitle">Senior Unity Developer</p>
+                <p class="hero-description">Building and optimizing mobile games in Unity since 2018.</p>
+                <a href="#featured" class="btn btn-primary">
+                    View Featured Games <i class="fas fa-arrow-down" aria-hidden="true"></i>
+                </a>
+            </div>
+
+            <a href="#featured-retrofix" class="hero-artwork">
+                <img src="https://play-lh.googleusercontent.com/A6AWvmBVT5-HM0qr1c9BYUdEYzu9q2l3dCpBmlC4R6vNqTReJl0Cc7UDrRk64Q7SyW4GRWrrMsHjZsJewnMylw=w1052-h592" alt="" fetchpriority="high">
+                <span class="hero-artwork-caption">
+                    <span>RetroFix: Repair Shop</span>
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </span>
             </a>
         </div>
-
-        
     </div>
-
-   
 </header>
 
 <main class="container">
@@ -73,12 +86,10 @@
 <!-- FEATURED GAMES -->
 <section id="featured" aria-labelledby="featured-title">
     <div class="section-header">
-        <span class="section-number" aria-hidden="true">01</span>
         <h2 id="featured-title">Featured Games</h2>
-        <div class="section-line"></div>
     </div>
     <div class="projects-grid">
-        <article class="project-card">
+        <article class="project-card" id="featured-retrofix">
             <div class="project-image">
                 <img src="https://play-lh.googleusercontent.com/A6AWvmBVT5-HM0qr1c9BYUdEYzu9q2l3dCpBmlC4R6vNqTReJl0Cc7UDrRk64Q7SyW4GRWrrMsHjZsJewnMylw=w526-h296" alt="" loading="lazy" decoding="async">
             </div>
@@ -165,11 +176,9 @@
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="card glass reveal">
+<section id="about" class="card glass">
     <div class="section-header">
-        <span class="section-number" aria-hidden="true">02</span>
         <h2>About Me</h2>
-        <div class="section-line"></div>
     </div>
     
     <div class="about-content">
@@ -220,11 +229,9 @@
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="card glass reveal">
+<section id="skills" class="card glass">
     <div class="section-header">
-        <span class="section-number" aria-hidden="true">03</span>
         <h2>Technical Skills</h2>
-        <div class="section-line"></div>
     </div>
     
     <div class="skills-grid">
@@ -298,15 +305,13 @@
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience" class="reveal">
+<section id="experience">
     <div class="section-header">
-        <span class="section-number" aria-hidden="true">04</span>
         <h2>Experience</h2>
-        <div class="section-line"></div>
     </div>
     
     <div class="timeline">
-        <div class="timeline-item reveal">
+        <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content card glass">
                 <span class="timeline-date">2020 - Present</span>
@@ -321,7 +326,7 @@
             </div>
         </div>
         
-        <div class="timeline-item reveal">
+        <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content card glass">
                 <span class="timeline-date">2018 - 2020</span>
@@ -340,9 +345,7 @@
 <!-- PROJECTS -->
 <section id="projects" aria-labelledby="projects-title">
     <div class="section-header">
-        <span class="section-number" aria-hidden="true">05</span>
         <h2 id="projects-title">Projects &amp; Games</h2>
-        <div class="section-line"></div>
     </div>
 
     <div class="filter-buttons" role="group" aria-label="Filter projects by genre" hidden>
@@ -705,11 +708,9 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="card glass reveal">
+<section id="contact-section" class="card glass">
     <div class="section-header">
-        <span class="section-number" aria-hidden="true">06</span>
         <h2>Let's Work Together</h2>
-        <div class="section-line"></div>
     </div>
     
     <div class="contact-content">
@@ -761,7 +762,7 @@
 </main>
 
 <!-- FOOTER -->
-<footer class="reveal">
+<footer>
     <div class="footer-content">
         <p>&copy; 2026 Aftab Ali - Game Developer Portfolio</p>
         <p class="footer-tagline">Crafted with <i class="fas fa-heart"></i> and Unity</p>
@@ -813,6 +814,32 @@ document.addEventListener('keydown', (event) => {
     }
 });
 
+// COPY EMAIL
+const copyEmail = document.getElementById('copy-email');
+const emailLink = document.getElementById('hero-email');
+const copyStatus = document.getElementById('copy-status');
+const copyLabel = copyEmail.querySelector('span');
+let copyFeedbackTimer;
+
+if (navigator.clipboard?.writeText) {
+    copyEmail.hidden = false;
+    copyEmail.addEventListener('click', async () => {
+        clearTimeout(copyFeedbackTimer);
+        copyStatus.textContent = '';
+        try {
+            await navigator.clipboard.writeText(emailLink.getAttribute('href').slice('mailto:'.length));
+            copyLabel.textContent = 'Copied!';
+            copyStatus.textContent = 'Email address copied.';
+        } catch {
+            copyLabel.textContent = 'Try again';
+            copyStatus.textContent = 'Copy failed. You can use the email link.';
+        }
+        copyFeedbackTimer = setTimeout(() => {
+            copyLabel.textContent = 'Copy email';
+        }, 2200);
+    });
+}
+
 // PROJECT FILTER
 const filterBar = document.querySelector('.filter-buttons');
 const filterButtons = filterBar.querySelectorAll('[data-filter]');
@@ -835,25 +862,6 @@ filterButtons.forEach(button => {
     });
 });
 
-// SCROLL REVEAL
-const reveals = document.querySelectorAll(".reveal");
-
-function revealOnScroll() {
-    reveals.forEach((el, index) => {
-        const windowHeight = window.innerHeight;
-        const elementTop = el.getBoundingClientRect().top;
-        const revealPoint = 120;
-        if (elementTop < windowHeight - revealPoint) {
-            setTimeout(() => {
-                el.classList.add("active");
-            }, index * 50);
-        }
-    });
-}
-
-window.addEventListener("scroll", revealOnScroll);
-revealOnScroll();
-
 // BACK TO TOP BUTTON
 const backToTop = document.getElementById('backToTop');
 
@@ -866,14 +874,7 @@ window.addEventListener('scroll', () => {
 });
 
 backToTop.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-});
-
-// ANIMATED GRADIENT ORBS
-const orbs = document.querySelectorAll('.gradient-orb');
-orbs.forEach((orb, index) => {
-    const duration = 20 + index * 5;
-    orb.style.animationDuration = `${duration}s`;
+    window.scrollTo({ top: 0 });
 });
 </script>
 
