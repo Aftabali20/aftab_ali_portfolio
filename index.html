@@ -474,7 +474,7 @@
             </div>
         </article>
 
-        <article class="project-card" data-categories="racing simulator">
+        <article class="project-card" id="offroad-fortuner" data-categories="racing simulator">
             <div class="project-image">
                 <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/e7/f3/d3e7f362-d202-5f7c-4d25-e7c137dbe7f4/6f6a4365-7366-4725-8671-92ba0b0e2a18_1.1.jpg/643x297bb.webp" alt="" loading="lazy" decoding="async">
             </div>
@@ -494,7 +494,7 @@
             </div>
         </article>
 
-        <article class="project-card" data-categories="racing simulator">
+        <article class="project-card" id="offroad-bmx" data-categories="racing simulator">
             <div class="project-image">
                 <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/47/1c/c5471c82-d0dd-1372-b0c6-a372278c371a/7e565607-e329-41c9-b7f2-c02af8202a3c_5.jpg/643x297bb.webp" alt="" loading="lazy" decoding="async">
             </div>
@@ -514,7 +514,7 @@
             </div>
         </article>
 
-        <article class="project-card" data-categories="simulator">
+        <article class="project-card" id="drug-lord" data-categories="simulator">
             <div class="project-image">
                 <img src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/b1/5b/13b15bea-e9f2-a021-fbb9-9c37537388e5/1.jpg/643x297bb.webp" alt="" loading="lazy" decoding="async">
             </div>
@@ -1003,7 +1003,13 @@ const carouselName = carouselGame.querySelector('span');
 const carouselPlay = document.getElementById('carousel-play');
 const carouselStatus = document.getElementById('carousel-status');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-const slides = Array.from(document.querySelectorAll('#featured .project-card'), (card, index) => {
+const slideCards = [
+    ...document.querySelectorAll('#featured .project-card'),
+    document.getElementById('offroad-fortuner'),
+    document.getElementById('drug-lord'),
+    document.getElementById('offroad-bmx')
+];
+const slides = slideCards.map((card, index) => {
     const image = index === 0 ? carouselImage.querySelector('img') : new Image();
     if (index !== 0) {
         image.alt = '';
@@ -1110,6 +1116,11 @@ filterButtons.forEach(button => {
         });
         projectCount.textContent = `${visibleCount} of ${projects.length} games shown.`;
     });
+});
+
+carouselGame.addEventListener('click', () => {
+    const project = document.getElementById(carouselGame.hash.slice(1));
+    if (project?.hidden) filterBar.querySelector('[data-filter="all"]').click();
 });
 
 // BACK TO TOP BUTTON
