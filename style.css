@@ -12,6 +12,7 @@
     --gradient-1: linear-gradient(135deg, var(--primary), #b5d96c);
     --display: 'Bricolage Grotesque', system-ui, sans-serif;
     --mono: 'IBM Plex Mono', monospace;
+    --site-header-height: 140px;
 }
 
 * {
@@ -22,36 +23,30 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-padding-top: calc(var(--site-header-height) + 12px);
 }
 
 body {
     font-family: 'Inter', system-ui, sans-serif;
     background: var(--dark);
     color: var(--light);
-    overflow-x: hidden;
+    overflow-x: clip;
     line-height: 1.7;
 }
 
 /* NAVBAR */
-.navbar {
-    position: fixed;
+.site-header {
+    position: sticky;
     top: 0;
-    left: 0;
-    width: 100%;
-    padding: 13px 0;
-    background: rgb(16 17 21 / 0.9);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(16px);
     z-index: 1000;
-    transition: all 0.3s ease;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+    background: rgb(16 17 21 / 0.96);
+    backdrop-filter: blur(16px);
 }
 
-.navbar.scrolled {
-    background: rgb(16 17 21 / 0.97);
-    backdrop-filter: blur(20px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 13px 0;
+.navbar {
+    padding: 8px 0;
 }
 
 .nav-container {
@@ -142,14 +137,14 @@ body {
 
 /* HERO */
 .hero {
-    padding: 94px 0 0;
     border-bottom: 1px solid var(--line);
     background:
         radial-gradient(ellipse at 85% 35%, rgb(156 164 255 / 0.12), transparent 56%),
         linear-gradient(155deg, var(--dark-2), var(--dark) 75%);
 }
 
-.hero-inner {
+.hero-inner,
+.header-contact-inner {
     max-width: 1200px;
     margin-inline: auto;
     padding-inline: clamp(16px, 4vw, 30px);
@@ -161,7 +156,7 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 4px 20px;
-    padding: 7px 16px;
+    padding: 3px 16px;
     border: 1px solid var(--line);
     border-radius: 12px;
     background: var(--dark-2);
@@ -178,6 +173,8 @@ body {
 
 .hero-contact a,
 .copy-email {
+    justify-content: center;
+    min-width: 98px;
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -300,36 +297,73 @@ body {
     border-radius: 18px;
     background: var(--dark-2);
     color: var(--light);
-    text-decoration: none;
     box-shadow: 0 24px 56px rgb(0 0 0 / 0.34);
-    transition: border-color 0.2s ease;
 }
 
-.hero-artwork img {
+.carousel-image {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: var(--dark-3);
+}
+
+.carousel-image img {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 10;
+    height: 100%;
     object-fit: cover;
-    background: var(--dark-3);
+}
+
+.carousel-image img[hidden],
+.carousel-controls[hidden] {
+    display: none;
 }
 
 .hero-artwork-caption {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    min-height: 52px;
-    padding: 10px 16px;
+    gap: 8px;
+    min-height: 68px;
+    padding: 8px 12px;
     border-top: 1px solid var(--line);
     font: 700 1rem var(--display);
 }
 
-.hero-artwork-caption i {
+.hero-artwork-caption a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--light);
+    text-decoration: none;
+}
+
+.hero-artwork-caption a i,
+.hero-artwork-caption a:hover {
     color: var(--primary);
 }
 
-.hero-artwork:hover {
+.carousel-controls {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 4px;
+}
+
+.carousel-controls button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--dark-3);
+    color: var(--light);
+    cursor: pointer;
+}
+
+.carousel-controls button:hover {
     border-color: var(--primary);
+    color: var(--primary);
 }
 
 :where(a, button):focus-visible {
@@ -919,11 +953,12 @@ footer {
 /* MOBILE RESPONSIVE */
 @media (max-width: 968px) {
     .nav-menu {
-        position: fixed;
-        top: 70px;
+        position: absolute;
+        top: 100%;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 70px);
+        max-height: calc(100dvh - var(--site-header-height));
+        overflow-y: auto;
         background: rgb(16 17 21 / 0.97);
         backdrop-filter: blur(20px);
         flex-direction: column;
@@ -985,16 +1020,20 @@ footer {
         grid-template-columns: minmax(0, 1fr);
     }
 
-    .hero-artwork img {
+    .carousel-image {
         aspect-ratio: 16 / 9;
     }
 }
 
 @media (max-width: 590px) {
+    :root {
+        --site-header-height: 174px;
+    }
+
     .hero-contact {
         justify-content: flex-start;
         gap: 0 16px;
-        padding: 5px 10px;
+        padding: 2px 10px;
     }
 
     .hero-email {
@@ -1007,6 +1046,7 @@ footer {
     }
 
     .copy-email {
+        min-width: 86px;
         padding-inline: 7px;
         font-size: 0.7rem;
     }
@@ -1017,6 +1057,12 @@ footer {
 
     .hero-layout {
         padding-block: 38px;
+    }
+
+    .hero-artwork-caption {
+        min-height: 74px;
+        padding-inline: 9px;
+        font-size: 0.9rem;
     }
 }
 
