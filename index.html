@@ -17,15 +17,15 @@
 <!-- NAVIGATION -->
 <nav class="navbar" id="navbar">
     <div class="nav-container">
-        <a href="#" class="logo">AFTAB<span>.ALI</span></a>
+        <a href="#home" class="logo">AFTAB<span>.ALI</span></a>
         <div class="nav-menu" id="navMenu">
+            <a href="#featured" class="nav-link">Projects</a>
             <a href="#about" class="nav-link">About</a>
             <a href="#skills" class="nav-link">Skills</a>
-            <a href="#projects" class="nav-link">Projects</a>
             <a href="#experience" class="nav-link">Experience</a>
             <a href="#contact" class="nav-link">Contact</a>
         </div>
-        <button class="nav-toggle" id="navToggle">
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
             <span></span>
             <span></span>
             <span></span>
@@ -49,11 +49,11 @@
         </div>
         <h1 class="glitch" data-text="AFTAB ALI">AFTAB ALI</h1>
         <p class="hero-subtitle">Senior Unity Developer</p>
-        <p class="hero-description">Crafting immersive gaming experiences with 4.5+ years of expertise</p>
+        <p class="hero-description">Building mobile games in Unity since 2018.</p>
 
         <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">
-                <span>View Projects</span>
+            <a href="#featured" class="btn btn-primary">
+                <span>View Featured Games</span>
                 <i class="fas fa-arrow-right"></i>
             </a>
             <a href="#contact" class="btn btn-outline">
@@ -70,10 +70,87 @@
 
 <main class="container">
 
+<!-- FEATURED GAMES -->
+<section id="featured" aria-labelledby="featured-title">
+    <div class="section-header">
+        <span class="section-number" aria-hidden="true">01</span>
+        <h2 id="featured-title">Featured Games</h2>
+        <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+        <article class="project-card">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/A3C0GatkzEwlASpRrk3UDuC0dLLhm_ba2ckM9PAQQbirZYQ50AyBnzhyWQK3tz2Hxlu9RWr1-OQBUOph1FnGsw=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Simulator</span>
+                    <span class="tag">Open World</span>
+                </div>
+                <h3>YUMI High School Simulator 3D</h3>
+                <p>Explore an open-world anime high school and interact with its characters.</p>
+                <p class="project-result">1M+ downloads on Google Play</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.ZeroLoft.anime.highschool.simulator" target="_blank" rel="noopener" class="project-link" aria-label="YUMI High School Simulator 3D on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/JK6BfvTCzqHmg7Qy53ZzzX7VpKRqZgCslp2ywfQQkOlSlIxHedW09xomZo9BzLWFbLpSqYISmCT56IiQq7xVXA=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Horror</span>
+                    <span class="tag">Simulator</span>
+                </div>
+                <h3>Animal Hospital: Anomaly Hunt</h3>
+                <p>Examine unusual animal patients and spot anomalies during a night shift. Listed as Anomaly Ward: Night Shift on Android.</p>
+                <p class="project-result">100K+ downloads on Google Play</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gvs.animal.anomaly.hospital" target="_blank" rel="noopener" class="project-link" aria-label="Animal Hospital: Anomaly Hunt on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                    <a href="https://apps.apple.com/gb/app/animal-hospital-anomaly-hunt/id6822621996" target="_blank" rel="noopener" class="project-link" aria-label="Animal Hospital: Anomaly Hunt on App Store (opens in a new tab)">
+                        <i class="fab fa-apple" aria-hidden="true"></i>
+                        App Store
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/wywN1IL33PjsWG8H9He5RXRiXMdQzOXxI-xA_a6I-kA-y5BYfb75IFqoip6tMJjpPE77WmfUenPeyGG0CmrVbTY=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Puzzle</span>
+                </div>
+                <h3>Yarn Puzzle: Sort &amp; Relax</h3>
+                <p>Sort and untangle colorful threads in a series of relaxed puzzles.</p>
+                <p class="project-result">50K+ downloads on Google Play</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gb.yarn.puzzle.sort.relaxing.game" target="_blank" rel="noopener" class="project-link" aria-label="Yarn Puzzle: Sort &amp; Relax on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+    </div>
+    <a href="#projects" class="featured-link">Browse all games <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+</section>
+
 <!-- ABOUT -->
 <section id="about" class="card glass reveal">
     <div class="section-header">
-        <span class="section-number">01</span>
+        <span class="section-number" aria-hidden="true">02</span>
         <h2>About Me</h2>
         <div class="section-line"></div>
     </div>
@@ -81,8 +158,7 @@
     <div class="about-content">
         <div class="about-text">
             <p class="lead">
-                I am a Unity Game Developer with over 5 years of experience designing, 
-                developing, and optimizing high-quality mobile games.
+                I have been designing, developing, and optimizing mobile games in Unity since 2018.
             </p>
             <p>
                 My expertise spans a wide range of game genres, including FPS/TPS, puzzle games, 
@@ -129,7 +205,7 @@
 <!-- SKILLS -->
 <section id="skills" class="card glass reveal">
     <div class="section-header">
-        <span class="section-number">02</span>
+        <span class="section-number" aria-hidden="true">03</span>
         <h2>Technical Skills</h2>
         <div class="section-line"></div>
     </div>
@@ -207,7 +283,7 @@
 <!-- EXPERIENCE -->
 <section id="experience" class="reveal">
     <div class="section-header">
-        <span class="section-number">03</span>
+        <span class="section-number" aria-hidden="true">04</span>
         <h2>Experience</h2>
         <div class="section-line"></div>
     </div>
@@ -245,45 +321,183 @@
 </section>
 
 <!-- PROJECTS -->
-<section id="projects" class="reveal">
+<section id="projects" aria-labelledby="projects-title">
     <div class="section-header">
-        <span class="section-number">04</span>
-        <h2>Projects & Games</h2>
+        <span class="section-number" aria-hidden="true">05</span>
+        <h2 id="projects-title">Projects &amp; Games</h2>
         <div class="section-line"></div>
     </div>
 
-    <div class="filter-buttons reveal">
-        <button class="filter-btn active" data-filter="all">
-            <i class="fas fa-th"></i> All
+    <div class="filter-buttons" role="group" aria-label="Filter projects by genre" hidden>
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+            <i class="fas fa-th" aria-hidden="true"></i> All
         </button>
-        <button class="filter-btn" data-filter="simulator">
-            <i class="fas fa-user"></i> Simulator
+        <button type="button" class="filter-btn" data-filter="simulator" aria-pressed="false">
+            <i class="fas fa-user" aria-hidden="true"></i> Simulator
         </button>
-        <button class="filter-btn" data-filter="horror">
-            <i class="fas fa-ghost"></i> Horror
+        <button type="button" class="filter-btn" data-filter="horror" aria-pressed="false">
+            <i class="fas fa-ghost" aria-hidden="true"></i> Horror
         </button>
-        <button class="filter-btn" data-filter="survival">
-            <i class="fas fa-heart"></i> Survival
+        <button type="button" class="filter-btn" data-filter="survival" aria-pressed="false">
+            <i class="fas fa-heart" aria-hidden="true"></i> Survival
         </button>
-        <button class="filter-btn" data-filter="casual">
-            <i class="fas fa-dice"></i> Casual
+        <button type="button" class="filter-btn" data-filter="casual" aria-pressed="false">
+            <i class="fas fa-dice" aria-hidden="true"></i> Casual
         </button>
-        <button class="filter-btn" data-filter="puzzle">
-            <i class="fas fa-puzzle-piece"></i> Puzzle
+        <button type="button" class="filter-btn" data-filter="puzzle" aria-pressed="false">
+            <i class="fas fa-puzzle-piece" aria-hidden="true"></i> Puzzle
+        </button>
+        <button type="button" class="filter-btn" data-filter="fighting" aria-pressed="false">
+            <i class="fas fa-fist-raised" aria-hidden="true"></i> Fighting
         </button>
     </div>
+    <p class="visually-hidden" id="project-count" role="status"></p>
 
-
-
-    <div class="projects-grid">
-        <div class="project-card reveal" data-category="puzzle">
+    <div class="projects-grid" id="project-grid">
+        <article class="project-card" data-categories="simulator">
             <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/RfZG9s0mLH3VLIdLBywA4bCYkPx3_5bN0SZCfZelf6g_QK-b9Nu3Wi6OwZuvpHDBe82vWpY_J3IabLzdmgXV820=w240-h480-rw" alt="Loom Flow">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gs.flow.connect.dot.link" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <img src="https://play-lh.googleusercontent.com/A3C0GatkzEwlASpRrk3UDuC0dLLhm_ba2ckM9PAQQbirZYQ50AyBnzhyWQK3tz2Hxlu9RWr1-OQBUOph1FnGsw=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Simulator</span>
+                    <span class="tag">Open World</span>
+                </div>
+                <h3>YUMI High School Simulator 3D</h3>
+                <p>Explore an open-world anime high school and interact with its characters.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.ZeroLoft.anime.highschool.simulator" target="_blank" rel="noopener" class="project-link" aria-label="YUMI High School Simulator 3D on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="horror simulator">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/JK6BfvTCzqHmg7Qy53ZzzX7VpKRqZgCslp2ywfQQkOlSlIxHedW09xomZo9BzLWFbLpSqYISmCT56IiQq7xVXA=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Horror</span>
+                    <span class="tag">Simulator</span>
+                </div>
+                <h3>Animal Hospital: Anomaly Hunt</h3>
+                <p>Examine unusual animal patients and spot anomalies during a night shift. Listed as Anomaly Ward: Night Shift on Android.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gvs.animal.anomaly.hospital" target="_blank" rel="noopener" class="project-link" aria-label="Animal Hospital: Anomaly Hunt on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                    <a href="https://apps.apple.com/gb/app/animal-hospital-anomaly-hunt/id6822621996" target="_blank" rel="noopener" class="project-link" aria-label="Animal Hospital: Anomaly Hunt on App Store (opens in a new tab)">
+                        <i class="fab fa-apple" aria-hidden="true"></i>
+                        App Store
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="puzzle">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/wywN1IL33PjsWG8H9He5RXRiXMdQzOXxI-xA_a6I-kA-y5BYfb75IFqoip6tMJjpPE77WmfUenPeyGG0CmrVbTY=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Puzzle</span>
+                </div>
+                <h3>Yarn Puzzle: Sort &amp; Relax</h3>
+                <p>Sort and untangle colorful threads in a series of relaxed puzzles.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gb.yarn.puzzle.sort.relaxing.game" target="_blank" rel="noopener" class="project-link" aria-label="Yarn Puzzle: Sort &amp; Relax on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="simulator">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/A6AWvmBVT5-HM0qr1c9BYUdEYzu9q2l3dCpBmlC4R6vNqTReJl0Cc7UDrRk64Q7SyW4GRWrrMsHjZsJewnMylw=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Simulator</span>
+                </div>
+                <h3>RetroFix: Repair Shop</h3>
+                <p>Restore retro electronics and run your own gadget repair shop.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gt.electronics.gadget.repairing.shop" target="_blank" rel="noopener" class="project-link" aria-label="RetroFix: Repair Shop on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="casual">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/mM-kAqIgcE0qso4uuQxAVZ-3trv4Nq5NUN9pX-QkYAKxFdeleKNBV4bYStKSIegy0poAgWNSu5LToKvIYQpnOA=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Casual</span>
+                    <span class="tag">Action</span>
+                </div>
+                <h3>Jump &amp; Snatch Memerots</h3>
+                <p>Jump past obstacles, grab Memerots, and escape the guards.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gbs.jump.snatch.memerots" target="_blank" rel="noopener" class="project-link" aria-label="Jump &amp; Snatch Memerots on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="simulator casual">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/WaD12Wq-_QZD3k8FnEHVCWzYhpuLHc8R9J8GKu5uvEj4lqjNNm-opzz-lYysZR-IFXq1oHYl3rKoEMwe7h-6Pg=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Simulator</span>
+                    <span class="tag">Casual</span>
+                </div>
+                <h3>Bracelet Making: Color Loops</h3>
+                <p>Combine beads and charms to design custom bracelets.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gbs.diy.bracelet.maker.asmr.game" target="_blank" rel="noopener" class="project-link" aria-label="Bracelet Making: Color Loops on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="casual">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/fT2YrXkSqDPfmSJqqPiHZB7ffCgmIVyoMMlhvmxlkX6mC5LL6mHfWyoAtAJemWG6Bv4U53UAbGS5b9LjO8tx0Q=w526-h296" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Casual</span>
+                </div>
+                <h3>Dumpling Deal Rush</h3>
+                <p>Trade squishy dumplings to build a fidget toy collection.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gbs.fidget.dumpling.trading" target="_blank" rel="noopener" class="project-link" aria-label="Dumpling Deal Rush on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="puzzle">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/RfZG9s0mLH3VLIdLBywA4bCYkPx3_5bN0SZCfZelf6g_QK-b9Nu3Wi6OwZuvpHDBe82vWpY_J3IabLzdmgXV820=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -292,18 +506,18 @@
                 </div>
                 <h3>Loom Flow Twisted Thread Puzzle</h3>
                 <p>Innovative puzzle game with engaging mechanics and smooth gameplay.</p>
-            </div>
-        </div>
-
-   
-        <div class="project-card reveal" data-category="puzzle">
-            <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/RCxz85Bi6u9Op8D4gf5PApdFFXLDFtosV6rRZvDR3Eof3TDRI8OSSh57hRYmCGH1vg=w480-h960-rw" alt="Snake Escaped">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gb.snake.escaped.puzzle.game" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gs.flow.connect.dot.link" target="_blank" rel="noopener" class="project-link" aria-label="Loom Flow Twisted Thread Puzzle on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="puzzle">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/RCxz85Bi6u9Op8D4gf5PApdFFXLDFtosV6rRZvDR3Eof3TDRI8OSSh57hRYmCGH1vg=w480-h960-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -312,38 +526,18 @@
                 </div>
                 <h3>Snake Escaped Puzzle Game</h3>
                 <p>Innovative puzzle game with engaging mechanics and smooth gameplay.</p>
-            </div>
-        </div>
-
-        
-        <div class="project-card reveal" data-category="puzzle">
-            <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/BxyG0diA1eNLM-Apj3WolWtBzQPJhTHx-7XUcvOLXQqJmWmNC8-0fUBhql-t4TTJ-OYIpM17TFfl1q2S5vH_=w480-h960-rw" alt="Yarn Puzzle">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gb.yarn.puzzle.sort.relaxing.game" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gb.snake.escaped.puzzle.game" target="_blank" rel="noopener" class="project-link" aria-label="Snake Escaped Puzzle Game on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
             </div>
-            <div class="project-info">
-                <div class="project-tags">
-                    <span class="tag">Puzzle</span>
-                    <span class="tag">Mobile</span>
-                </div>
-                <h3>Yarn Puzzle: Sort & Relax</h3>
-                <p>Yarn puzzle is a creative and relaxing puzzle.</p>
-            </div>
-        </div>
+        </article>
 
-
-         <div class="project-card reveal" data-category="puzzle">
+        <article class="project-card" data-categories="simulator">
             <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/6ezO_1Imk6itfp6LS9VTcNL3VapvByI2jxrJAnO9qKOR-pyGLdgJFCNVbPiG3XxvQWov=w240-h480-rw" alt="Deadline Devlivery">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gbs.speedy.delivery.time.attack" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
+                <img src="https://play-lh.googleusercontent.com/6ezO_1Imk6itfp6LS9VTcNL3VapvByI2jxrJAnO9qKOR-pyGLdgJFCNVbPiG3XxvQWov=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -352,18 +546,18 @@
                 </div>
                 <h3>Speedy Delivery: Time Attack</h3>
                 <p>Step into the fast-paced world of Speedy Delivery.</p>
-            </div>
-        </div>
-        
-
-        <div class="project-card reveal" data-category="survival">
-            <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/s1ohX1SYSqKUjO4Zyt11Cev5jlq-SFEznD1nyMA3VOxB68XjNgfafyifx3O1HLsa5Kwgtn1TUw6WhOoC1Q4V5Q=w240-h480-rw" alt="Forest Escape">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gvs.survival.mystery.forest.days" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gbs.speedy.delivery.time.attack" target="_blank" rel="noopener" class="project-link" aria-label="Speedy Delivery: Time Attack on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="survival horror">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/s1ohX1SYSqKUjO4Zyt11Cev5jlq-SFEznD1nyMA3VOxB68XjNgfafyifx3O1HLsa5Kwgtn1TUw6WhOoC1Q4V5Q=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -372,36 +566,18 @@
                 </div>
                 <h3>Forest Escape Survival Days</h3>
                 <p>Stealth horror survival game with intense atmosphere and challenging gameplay.</p>
-            </div>
-        </div>
-
-        <div class="project-card reveal" data-category="survival">
-            <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/w7xGfNO5V_BoQwpF0uzS9T6_zr49WXCwiKL9-6h3yk9UmP4vIuhQweWfZvmeMi173JrJgEnoGFFIGNmhhgdwyI8=w240-h480-rw" alt="Prison Escape">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gvs.labubu.prison.escape" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gvs.survival.mystery.forest.days" target="_blank" rel="noopener" class="project-link" aria-label="Forest Escape Survival Days on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
             </div>
-            <div class="project-info">
-                <div class="project-tags">
-                    <span class="tag">Survival</span>
-                    <span class="tag">Strategy</span>
-                </div>
-                <h3>Labubu Prison Escape</h3>
-                <p>Strategic survival game with complex escape mechanics and engaging storyline.</p>
-            </div>
-        </div>
+        </article>
 
-        <div class="project-card reveal" data-category="simulator">
+        <article class="project-card" data-categories="simulator fighting">
             <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/eIXRH2E2Rs8FvcWb9BTgh3nYlhBMM0K8oTkLZqbMiZh-yOfiOKNF-1iIyArkHrdggaaM=w240-h480-rw" alt="Boxing Fight">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gs.boxing.fighter.knockout.champion" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
+                <img src="https://play-lh.googleusercontent.com/eIXRH2E2Rs8FvcWb9BTgh3nYlhBMM0K8oTkLZqbMiZh-yOfiOKNF-1iIyArkHrdggaaM=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -410,36 +586,18 @@
                 </div>
                 <h3>The Thrill of The Boxing Fight</h3>
                 <p>Realistic boxing simulator with dynamic combat mechanics.</p>
-            </div>
-        </div>
-
-        <div class="project-card reveal" data-category="simulator">
-            <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/jr2XJzNgEj8n7zqLc0eYll2iN2Hb7Yl2ldheiy-__JWeAmJCcpWAQ9tbrIxxTLMhMl0G=w240-h480-rw" alt="YUMI High School">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.ZeroLoft.anime.highschool.simulator" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gs.boxing.fighter.knockout.champion" target="_blank" rel="noopener" class="project-link" aria-label="The Thrill of The Boxing Fight on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
             </div>
-            <div class="project-info">
-                <div class="project-tags">
-                    <span class="tag">Simulator</span>
-                    <span class="tag">Open World</span>
-                </div>
-                <h3>YUMI High School Simulator</h3>
-                <p>Open-world anime simulation with immersive gameplay and rich interactions.</p>
-            </div>
-        </div>
+        </article>
 
-        <div class="project-card reveal" data-category="simulator">
+        <article class="project-card" data-categories="simulator">
             <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/qJdwgQsK78U1Gi155IQlhVuPqxBEwIVVAT1b8T7diUBILtihMwk5Qm1z6COscabXlw=w240-h480-rw" alt="Anime Mother">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.ZeroLoft.anime.mother.simulator.twin.babies.life" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
+                <img src="https://play-lh.googleusercontent.com/qJdwgQsK78U1Gi155IQlhVuPqxBEwIVVAT1b8T7diUBILtihMwk5Qm1z6COscabXlw=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -448,17 +606,18 @@
                 </div>
                 <h3>Anime Mother Twin Babies</h3>
                 <p>Heartwarming family life simulation with detailed parenting mechanics.</p>
-            </div>
-        </div>
-
-        <div class="project-card reveal" data-category="casual">
-            <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/xbHZJKJdX1M06fTVXha36VIpaihdns1NskUEghbVJv6US4MPcPGfzdHT_oPrb4aaZYg=w240-h480-rw" alt="Head Smash">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gs.head.smash.hero" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.ZeroLoft.anime.mother.simulator.twin.babies.life" target="_blank" rel="noopener" class="project-link" aria-label="Anime Mother Twin Babies on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="casual">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/xbHZJKJdX1M06fTVXha36VIpaihdns1NskUEghbVJv6US4MPcPGfzdHT_oPrb4aaZYg=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -467,36 +626,18 @@
                 </div>
                 <h3>Hit Hero: Head Smash</h3>
                 <p>Fast-paced casual action game with addictive gameplay loop.</p>
-            </div>
-        </div>
-
-        <div class="project-card reveal" data-category="puzzle">
-            <div class="project-image">
-                <img src="https://i.ibb.co/3s0Qm1p/anime-mother.jpg" alt="Nut Sort">
-                <div class="project-overlay">
-                    <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gs.head.smash.hero" target="_blank" rel="noopener" class="project-link" aria-label="Hit Hero: Head Smash on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
                     </a>
                 </div>
             </div>
-            <div class="project-info">
-                <div class="project-tags">
-                    <span class="tag">Puzzle</span>
-                    <span class="tag">Casual</span>
-                </div>
-                <h3>Nut Sort</h3>
-                <p>Relaxing color puzzle game with satisfying mechanics.</p>
-            </div>
-        </div>
+        </article>
 
-        <div class="project-card reveal" data-category="casual">
+        <article class="project-card" data-categories="casual">
             <div class="project-image">
-                <img src="https://play-lh.googleusercontent.com/bvtlguZcPfgcc5V8lx-_kdFeRDFJ4lMjUHSdaxXkL2cplah1ntGbcZYy_88k2cJmYD8=w240-h480-rw" alt="Punchy Guy">
-                <div class="project-overlay">
-                    <a href="https://play.google.com/store/apps/details?id=com.gvs.punch.hit.web.puzzle3d.games" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                    </a>
-                </div>
+                <img src="https://play-lh.googleusercontent.com/bvtlguZcPfgcc5V8lx-_kdFeRDFJ4lMjUHSdaxXkL2cplah1ntGbcZYy_88k2cJmYD8=w240-h480-rw" alt="" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <div class="project-tags">
@@ -505,15 +646,51 @@
                 </div>
                 <h3>Web Punchy Guy</h3>
                 <p>Dynamic 3D casual action with unique web-based mechanics.</p>
+                <div class="project-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.gvs.punch.hit.web.puzzle3d.games" target="_blank" rel="noopener" class="project-link" aria-label="Web Punchy Guy on Google Play (opens in a new tab)">
+                        <i class="fab fa-google-play" aria-hidden="true"></i>
+                        Google Play
+                    </a>
+                </div>
             </div>
-        </div>
+        </article>
+
+        <article class="project-card" data-categories="survival">
+            <div class="project-image">
+                <img src="https://play-lh.googleusercontent.com/w7xGfNO5V_BoQwpF0uzS9T6_zr49WXCwiKL9-6h3yk9UmP4vIuhQweWfZvmeMi173JrJgEnoGFFIGNmhhgdwyI8=w240-h480-rw" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Survival</span>
+                    <span class="tag">Strategy</span>
+                </div>
+                <h3>Labubu Prison Escape</h3>
+                <p>Strategic survival game with complex escape mechanics and engaging storyline.</p>
+                <p class="project-availability">Store link unavailable</p>
+            </div>
+        </article>
+
+        <article class="project-card" data-categories="puzzle">
+            <div class="project-image project-image-placeholder">
+                <i class="fas fa-puzzle-piece" aria-hidden="true"></i>
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span class="tag">Puzzle</span>
+                    <span class="tag">Casual</span>
+                </div>
+                <h3>Nut Sort</h3>
+                <p>Relaxing color puzzle game with satisfying mechanics.</p>
+                <p class="project-availability">Store link unavailable</p>
+            </div>
+        </article>
     </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact" class="card glass reveal">
     <div class="section-header">
-        <span class="section-number">05</span>
+        <span class="section-number" aria-hidden="true">06</span>
         <h2>Let's Work Together</h2>
         <div class="section-line"></div>
     </div>
@@ -581,20 +758,8 @@
 
 <!-- JS -->
 <script>
-// SMOOTH SCROLL
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-    });
-});
-
 // NAVBAR SCROLL
 const navbar = document.getElementById('navbar');
-let lastScroll = 0;
 
 window.addEventListener('scroll', () => {
     const currentScroll = window.pageYOffset;
@@ -604,43 +769,52 @@ window.addEventListener('scroll', () => {
     } else {
         navbar.classList.remove('scrolled');
     }
-    
-    lastScroll = currentScroll;
 });
 
 // MOBILE MENU
 const navToggle = document.getElementById('navToggle');
 const navMenu = document.getElementById('navMenu');
 
+function setMenuOpen(isOpen) {
+    navToggle.classList.toggle('active', isOpen);
+    navMenu.classList.toggle('active', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen);
+}
+
 navToggle.addEventListener('click', () => {
-    navToggle.classList.toggle('active');
-    navMenu.classList.toggle('active');
+    setMenuOpen(navToggle.getAttribute('aria-expanded') === 'false');
 });
 
-// Close menu when clicking a link
-document.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-        navToggle.classList.remove('active');
-        navMenu.classList.remove('active');
-    });
+navbar.addEventListener('click', (event) => {
+    if (event.target.closest('a')) setMenuOpen(false);
+});
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+        setMenuOpen(false);
+        navToggle.focus();
+    }
 });
 
 // PROJECT FILTER
-const filterButtons = document.querySelectorAll(".filter-btn");
-const projects = document.querySelectorAll(".project-card");
+const filterBar = document.querySelector('.filter-buttons');
+const filterButtons = filterBar.querySelectorAll('[data-filter]');
+const projects = document.querySelectorAll('#project-grid [data-categories]');
+const projectCount = document.getElementById('project-count');
 
-filterButtons.forEach(btn => {
-    btn.addEventListener("click", () => {
-        filterButtons.forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
+filterBar.hidden = false;
+filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        const filter = button.dataset.filter;
+        filterButtons.forEach(option => option.setAttribute('aria-pressed', option === button));
 
-        const filter = btn.dataset.filter;
+        let visibleCount = 0;
         projects.forEach(project => {
-            project.classList.remove("hide");
-            if (filter !== "all" && project.dataset.category !== filter) {
-                project.classList.add("hide");
-            }
+            const isMatch = filter === 'all' || project.dataset.categories.split(' ').includes(filter);
+            project.hidden = !isMatch;
+            if (isMatch) visibleCount++;
         });
+        projectCount.textContent = `${visibleCount} of ${projects.length} games shown.`;
     });
 });
 
