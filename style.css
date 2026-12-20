@@ -198,6 +198,24 @@ body {
     color: var(--primary);
 }
 
+.hero-contact .download-cv {
+    padding-inline: 12px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    background: var(--primary);
+    color: var(--dark);
+    white-space: nowrap;
+}
+
+.hero-contact .download-cv i {
+    color: inherit;
+}
+
+.hero-contact .download-cv:hover {
+    background: var(--dark);
+    color: var(--primary);
+}
+
 .copy-email {
     padding: 0 10px;
     border: 1px solid var(--line);
@@ -1036,8 +1054,8 @@ footer {
 
     .hero-contact {
         justify-content: flex-start;
-        gap: 0 16px;
-        padding: 2px 10px;
+        gap: 4px 8px;
+        padding: 4px 10px;
     }
 
     .hero-email {
@@ -1046,7 +1064,13 @@ footer {
     }
 
     .hero-contact a {
+        min-width: 0;
+        gap: 6px;
         font-size: 0.8rem;
+    }
+
+    .hero-contact .download-cv {
+        padding-inline: 8px;
     }
 
     .copy-email {
